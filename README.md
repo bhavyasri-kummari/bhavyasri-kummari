@@ -5,21 +5,11 @@
 
 <!-- 2. ANIMATED TYPING INTRODUCTION -->
 <p align="center">
-  <a href="https://github.com/bhavyasri-kummari">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&repeat=true&width=640&lines=Hi%2C+I%27m+Bhavya+Sri+Kummari;AI%2FML+Enthusiast;Python+Developer;Machine+Learning+Explorer;Generative+AI+Enthusiast;Building+Intelligent+Solutions" alt="Animated typing header" />
-  </a>
+  <a href="https://github.com/bhavyasri-kummari"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&repeat=true&width=640&lines=Hi%2C+I%27m+Bhavya+Sri+Kummari;AI%2FML+Enthusiast;Python+Developer;Machine+Learning+Explorer;Generative+AI+Enthusiast;Building+Intelligent+Solutions" alt="Animated typing header" /></a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=bhavyasri-kummari&label=PROFILE%20VIEWS&color=00D4FF&labelColor=0D1117&style=flat-square" alt="Profile views" />
-  &nbsp;
-  <a href="https://github.com/bhavyasri-kummari">
-    <img src="https://img.shields.io/badge/Focus-AI%20%26%20Machine%20Learning-8B5CF6?style=flat-square&labelColor=0D1117" alt="Focus: AI & ML" />
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/bhavyasri091/">
-    <img src="https://img.shields.io/badge/Status-Open%20to%20Learning%20%26%20Collaborating-3B82F6?style=flat-square&labelColor=0D1117" alt="Open to collaborating" />
-  </a>
+  <img src="https://komarev.com/ghpvc/?username=bhavyasri-kummari&label=PROFILE%20VIEWS&color=00D4FF&labelColor=0D1117&style=flat-square" alt="Profile views" />&nbsp;&nbsp;<a href="https://github.com/bhavyasri-kummari"><img src="https://img.shields.io/badge/Focus-AI%20%26%20Machine%20Learning-8B5CF6?style=flat-square&labelColor=0D1117" alt="Focus: AI & ML" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/bhavyasri091/"><img src="https://img.shields.io/badge/Status-Open%20to%20Learning%20%26%20Collaborating-3B82F6?style=flat-square&labelColor=0D1117" alt="Open to collaborating" /></a>
 </p>
 
 ---
@@ -43,17 +33,20 @@ $ whoami
 Bhavya Sri Kummari
 
 $ role
-AI/ML Enthusiast | Python Developer | Aspiring Machine Learning Engineer
+AI/ML Enthusiast | Python Developer
+Aspiring Machine Learning Engineer
 
 $ education
 B.Tech in Computer Science & Engineering (AI & ML)
-CMR Institute of Technology, Hyderabad | 2024–2028 | CGPA: 9.39/10
+CMR Institute of Technology, Hyderabad (2024–2028)
+CGPA: 9.39/10
 
 $ interests
-Artificial Intelligence | Machine Learning | Generative AI | LLMs | Data Science
+AI | Machine Learning | Generative AI | LLMs | Data Science
 
 $ currently_focused_on
-Building intelligent applications and improving problem-solving skills.
+Building intelligent applications &
+improving problem-solving skills.
 ```
 
 ---
@@ -70,7 +63,7 @@ Building intelligent applications and improving problem-solving skills.
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" width="38" height="38" alt="FastAPI" title="FastAPI" />&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="38" height="38" alt="PostgreSQL" title="PostgreSQL" />&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="38" height="38" alt="Git" title="Git" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/github/FFFFFF" width="38" height="38" alt="GitHub" title="GitHub" />&nbsp;&nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/FFFFFF" /><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/github/181717" /><img src="https://cdn.simpleicons.org/github/181717" width="38" height="38" alt="GitHub" title="GitHub" /></picture>&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/streamlit/streamlit-original.svg" width="38" height="38" alt="Streamlit" title="Streamlit" />
 </p>
 
@@ -103,11 +96,7 @@ Building intelligent applications and improving problem-solving skills.
       <p>
         <code>Python</code> <code>FastAPI</code> <code>MCP</code> <code>PostgreSQL</code> <code>REST APIs</code> <code>GenAI</code>
       </p>
-      <p>
-        <a href="https://github.com/bhavyasri-kummari/Twiggy-Genie">
-          <img src="https://img.shields.io/badge/View_Repository-0D1117?style=flat-square&logo=github&logoColor=00D4FF" alt="View Twiggy Genie repository" />
-        </a>
-      </p>
+      <p><a href="https://github.com/bhavyasri-kummari/Twiggy-Genie"><img src="https://img.shields.io/badge/View_Repository-0D1117?style=flat-square&logo=github&logoColor=00D4FF" alt="View Twiggy Genie repository" /></a></p>
     </td>
     <td width="50%" valign="top">
       <h3>JobRank-AI</h3>
@@ -121,11 +110,7 @@ Building intelligent applications and improving problem-solving skills.
       <p>
         <code>Python</code> <code>XGBoost</code> <code>Scikit-learn</code> <code>Pandas</code> <code>Data Processing</code>
       </p>
-      <p>
-        <a href="https://github.com/bhavyasri-kummari/JobRank-AI">
-          <img src="https://img.shields.io/badge/View_Repository-0D1117?style=flat-square&logo=github&logoColor=00D4FF" alt="View JobRank-AI repository" />
-        </a>
-      </p>
+      <p><a href="https://github.com/bhavyasri-kummari/JobRank-AI"><img src="https://img.shields.io/badge/View_Repository-0D1117?style=flat-square&logo=github&logoColor=00D4FF" alt="View JobRank-AI repository" /></a></p>
     </td>
   </tr>
   <tr>
@@ -140,11 +125,7 @@ Building intelligent applications and improving problem-solving skills.
       <p>
         <code>Python</code> <code>Machine Learning</code> <code>XGBoost</code> <code>FastAPI</code> <code>Streamlit</code>
       </p>
-      <p>
-        <a href="https://github.com/bhavyasri-kummari/Advertisement_Success_Prediction">
-          <img src="https://img.shields.io/badge/View_Repository-0D1117?style=flat-square&logo=github&logoColor=00D4FF" alt="View Advertisement Success Prediction repository" />
-        </a>
-      </p>
+      <p><a href="https://github.com/bhavyasri-kummari/Advertisement_Success_Prediction"><img src="https://img.shields.io/badge/View_Repository-0D1117?style=flat-square&logo=github&logoColor=00D4FF" alt="View Advertisement Success Prediction repository" /></a></p>
     </td>
     <td width="50%" valign="top">
       <h3>Fake Account Detection</h3>
@@ -170,9 +151,8 @@ Building intelligent applications and improving problem-solving skills.
 ## GitHub Statistics
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats-fast.vercel.app/api?username=bhavyasri-kummari&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D4FF&icon_color=8B5CF6&text_color=C9D1D9" alt="Bhavya Sri Kummari's GitHub Stats" />
-  &nbsp;
-  <img height="170" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=bhavyasri-kummari&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D4FF&text_color=C9D1D9" alt="Most Used Programming Languages" />
+  <img width="49%" src="https://github-readme-stats-fast.vercel.app/api?username=bhavyasri-kummari&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D4FF&icon_color=8B5CF6&text_color=C9D1D9" alt="Bhavya Sri Kummari's GitHub Stats" />
+  <img width="45%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=bhavyasri-kummari&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D4FF&text_color=C9D1D9" alt="Most Used Programming Languages" />
 </p>
 
 <p align="center">
@@ -224,17 +204,7 @@ Building intelligent applications and improving problem-solving skills.
 ## Connect With Me
 
 <p align="center">
-  <a href="https://github.com/bhavyasri-kummari">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" />
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/bhavyasri091/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2EyLjA2MiAyLjA2MiAwIDAxLTIuMDYzLTIuMDY1IDIuMDY0IDIuMDY0IDAgMTEyLjA2MyAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B" alt="LinkedIn" />
-  </a>
-  &nbsp;
-  <a href="https://leetcode.com/u/bhavyasri_091/">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=0D1117" alt="LeetCode" />
-  </a>
+  <a href="https://github.com/bhavyasri-kummari"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/bhavyasri091/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2EyLjA2MiAyLjA2MiAwIDAxLTIuMDYzLTIuMDY1IDIuMDY0IDIuMDY0IDAgMTEyLjA2MyAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="https://leetcode.com/u/bhavyasri_091/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=0D1117" alt="LeetCode" /></a>
 </p>
 
 ---
