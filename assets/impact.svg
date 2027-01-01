@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="106" viewBox="0 0 960 106" fill="none">
+  <style>
+    .bg { fill: #0D1117; stroke: #1F2937; stroke-width: 1; }
+    .val { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-size: 22px; font-weight: 800; letter-spacing: 0.2px; }
+    .lbl { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-size: 11px; font-weight: 600; fill: #9CA3AF; letter-spacing: 1.2px; text-transform: uppercase; }
+    .sub { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-size: 11px; fill: #6B7280; }
+    .bar { opacity: 0.85; }
+    @keyframes pulse {
+      0%, 100% { opacity: 0.55; }
+      50% { opacity: 1; }
+    }
+    .glow { animation: pulse 3.2s ease-in-out infinite; }
+    .glow2 { animation: pulse 3.2s ease-in-out 0.8s infinite; }
+    .glow3 { animation: pulse 3.2s ease-in-out 1.6s infinite; }
+    .glow4 { animation: pulse 3.2s ease-in-out 2.4s infinite; }
+  </style>
+  <defs>
+    <linearGradient id="c1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00D4FF" />
+      <stop offset="100%" stop-color="#3B82F6" />
+    </linearGradient>
+    <linearGradient id="c2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFA116" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+    <linearGradient id="c3" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8B5CF6" />
+      <stop offset="100%" stop-color="#00D4FF" />
+    </linearGradient>
+    <linearGradient id="c4" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3B82F6" />
+      <stop offset="100%" stop-color="#8B5CF6" />
+    </linearGradient>
+  </defs>
+
+  <!-- Card 1 -->
+  <rect class="bg" x="4" y="6" width="226" height="94" rx="12" />
+  <rect class="glow" x="20" y="6" width="194" height="3" rx="1.5" fill="url(#c1)" />
+  <text class="lbl" x="117" y="34" text-anchor="middle">ACADEMIC RANK</text>
+  <text class="val" x="117" y="64" text-anchor="middle" fill="#00D4FF">9.39 / 10</text>
+  <text class="sub" x="117" y="84" text-anchor="middle">Dept. Topper • CMRIT</text>
+
+  <!-- Card 2 -->
+  <rect class="bg" x="246" y="6" width="226" height="94" rx="12" />
+  <rect class="glow2" x="262" y="6" width="194" height="3" rx="1.5" fill="url(#c2)" />
+  <text class="lbl" x="359" y="34" text-anchor="middle">LEETCODE SOLVED</text>
+  <text class="val" x="359" y="64" text-anchor="middle" fill="#FFA116">500+ Problems</text>
+  <text class="sub" x="359" y="84" text-anchor="middle">Consistent DSA Practice</text>
+
+  <!-- Card 3 -->
+  <rect class="bg" x="488" y="6" width="226" height="94" rx="12" />
+  <rect class="glow3" x="504" y="6" width="194" height="3" rx="1.5" fill="url(#c3)" />
+  <text class="lbl" x="601" y="34" text-anchor="middle">CONSISTENCY</text>
+  <text class="val" x="601" y="64" text-anchor="middle" fill="#A855F7">365-Day Badge</text>
+  <text class="sub" x="601" y="84" text-anchor="middle">LeetCode Annual Streak</text>
+
+  <!-- Card 4 -->
+  <rect class="bg" x="730" y="6" width="226" height="94" rx="12" />
+  <rect class="glow4" x="746" y="6" width="194" height="3" rx="1.5" fill="url(#c4)" />
+  <text class="lbl" x="843" y="34" text-anchor="middle">TCS CODEVITA 2026</text>
+  <text class="val" x="843" y="64" text-anchor="middle" fill="#3B82F6">6 Solved</text>
+  <text class="sub" x="843" y="84" text-anchor="middle">Zone 2 Competitive Round</text>
+</svg>
