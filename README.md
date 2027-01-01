@@ -39,8 +39,15 @@ I enjoy developing intelligent, backend-powered applications and have practical 
 
 Alongside project building, I actively practice data structures and algorithms to sharpen my problem-solving foundations. My goal is to grow into a **Machine Learning Engineer** who builds reliable, scalable AI-powered software that solves real-world problems.
 
-<!-- 4. TERMINAL-STYLE INTRODUCTION -->
+<!-- 4. ANIMATED LIVE DEVELOPER CONSOLE -->
 ## `>_` Developer Profile
+
+<p align="center">
+  <img src="./assets/status-console.svg" alt="Live developer status console: Focus on Generative AI, LLMs, and Applied ML; Building Intelligent Backend-Powered AI Applications; B.Tech CSE AI & ML at CMRIT Hyderabad (9.39/10)" width="100%" />
+</p>
+
+<details>
+  <summary><strong>Open Interactive Terminal View</strong></summary>
 
 ```bash
 $ whoami
@@ -63,12 +70,18 @@ Building intelligent applications &
 improving problem-solving skills.
 ```
 
+</details>
+
 <p align="center">
   <img src="./assets/divider.svg" width="100%" alt="" />
 </p>
 
-<!-- 5. TECHNICAL SKILLS -->
+<!-- 5. TECHNICAL SKILLS & ANIMATED AI/ML PIPELINE -->
 ## Technical Skills
+
+<p align="center">
+  <img src="./assets/ai-pipeline.svg" alt="Animated End-to-End AI/ML Engineering Workflow: Data Ingestion -> Feature Engineering -> ML & Ranking -> APIs & Tools -> AI Solutions" width="100%" />
+</p>
 
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="38" height="38" alt="Python" title="Python" />&nbsp;&nbsp;&nbsp;
@@ -99,6 +112,12 @@ improving problem-solving skills.
 
 <!-- 6. FEATURED PROJECTS -->
 ## Featured Projects
+
+<p align="center">
+  <a href="https://github.com/bhavyasri-kummari/Twiggy-Genie"><img width="32%" src="https://github-readme-stats-fast.vercel.app/api/pin/?username=bhavyasri-kummari&repo=Twiggy-Genie&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D4FF&icon_color=8B5CF6&text_color=C9D1D9" alt="Live Twiggy-Genie repository card" /></a>
+  <a href="https://github.com/bhavyasri-kummari/JobRank-AI"><img width="32%" src="https://github-readme-stats-fast.vercel.app/api/pin/?username=bhavyasri-kummari&repo=JobRank-AI&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D4FF&icon_color=8B5CF6&text_color=C9D1D9" alt="Live JobRank-AI repository card" /></a>
+  <a href="https://github.com/bhavyasri-kummari/Advertisement_Success_Prediction"><img width="32%" src="https://github-readme-stats-fast.vercel.app/api/pin/?username=bhavyasri-kummari&repo=Advertisement_Success_Prediction&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D4FF&icon_color=8B5CF6&text_color=C9D1D9" alt="Live Advertisement_Success_Prediction repository card" /></a>
+</p>
 
 <table>
   <tr>
@@ -226,7 +245,11 @@ improving problem-solving skills.
 </p>
 
 <p align="center">
-  <a href="https://leetcode.com/u/bhavyasri_091/"><img width="72%" src="https://leetcard.jacoblin.cool/bhavyasri_091?theme=dark&font=JetBrains+Mono&ext=heatmap" alt="Live LeetCode Stats and 52-Week Heatmap for bhavyasri_091" /></a>
+  <a href="https://leetcode.com/u/bhavyasri_091/"><img width="72%" src="https://leetcard.jacoblin.cool/bhavyasri_091?theme=dark&font=JetBrains+Mono&ext=heatmap" alt="Live auto-updating LeetCode Stats and 52-Week Heatmap for bhavyasri_091" /></a>
+</p>
+
+<p align="center">
+  <sub><em>Live LeetCode card refreshes automatically every ~5 minutes as new problems are solved.</em></sub>
 </p>
 
 - **Academic Excellence:** Department Topper at CMR Institute of Technology, Hyderabad (CGPA **9.39/10**).
@@ -243,6 +266,10 @@ improving problem-solving skills.
 
 <p align="center">
   <a href="https://github.com/bhavyasri-kummari"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/bhavyasri091/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2EyLjA2MiAyLjA2MiAwIDAxLTIuMDYzLTIuMDY1IDIuMDY0IDIuMDY0IDAgMTEyLjA2MyAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="https://leetcode.com/u/bhavyasri_091/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=0D1117" alt="LeetCode" /></a>
+</p>
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Daily rotating developer quote" />
 </p>
 
 <!-- 11. PROFESSIONAL FOOTER -->

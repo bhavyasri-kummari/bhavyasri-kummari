@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="164" viewBox="0 0 960 164" fill="none">
+  <style>
+    .card { fill: #0D1117; stroke: #1E293B; stroke-width: 1.2; }
+    .hdr { font-family: 'Segoe UI', -apple-system, Roboto, sans-serif; font-size: 11px; font-weight: 700; fill: #94A3B8; letter-spacing: 1.8px; }
+    .num { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; font-size: 10px; font-weight: 700; letter-spacing: 1px; }
+    .title { font-family: 'Segoe UI', -apple-system, Roboto, sans-serif; font-size: 13px; font-weight: 700; fill: #F8FAFC; }
+    .sub { font-family: 'Segoe UI', -apple-system, Roboto, sans-serif; font-size: 10.5px; fill: #94A3B8; }
+    .node { fill: #111827; stroke-width: 1.4; }
+    @keyframes nodePulse {
+      0%, 100% { stroke-opacity: 0.5; }
+      50% { stroke-opacity: 1; }
+    }
+    .p1 { animation: nodePulse 3.5s ease-in-out 0s infinite; }
+    .p2 { animation: nodePulse 3.5s ease-in-out 0.7s infinite; }
+    .p3 { animation: nodePulse 3.5s ease-in-out 1.4s infinite; }
+    .p4 { animation: nodePulse 3.5s ease-in-out 2.1s infinite; }
+    .p5 { animation: nodePulse 3.5s ease-in-out 2.8s infinite; }
+  </style>
+  <defs>
+    <linearGradient id="bgGlow" x1="0" y1="0" x2="960" y2="164" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00D4FF" stop-opacity="0.06" />
+      <stop offset="50%" stop-color="#0D1117" stop-opacity="0" />
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.08" />
+    </linearGradient>
+    <linearGradient id="pipeGrad" x1="100" y1="92" x2="860" y2="92" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00D4FF" />
+      <stop offset="50%" stop-color="#3B82F6" />
+      <stop offset="100%" stop-color="#8B5CF6" />
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1E293B" stroke-width="0.5" opacity="0.45" />
+    </pattern>
+  </defs>
+
+  <rect class="card" x="2" y="2" width="956" height="160" rx="14" />
+  <rect x="2" y="2" width="956" height="160" rx="14" fill="url(#grid)" />
+  <rect x="2" y="2" width="956" height="160" rx="14" fill="url(#bgGlow)" />
+
+  <!-- Header -->
+  <circle cx="26" cy="24" r="4" fill="#00D4FF">
+    <animate attributeName="opacity" values="0.4;1;0.4" dur="2s" repeatCount="indefinite" />
+  </circle>
+  <text class="hdr" x="39" y="28">END-TO-END AI / ML ENGINEERING WORKFLOW</text>
+  <text class="num" x="932" y="28" text-anchor="end" fill="#64748B">ACTIVE PIPELINE</text>
+
+  <!-- Connecting Pipeline Line -->
+  <line x1="168" y1="92" x2="792" y2="92" stroke="url(#pipeGrad)" stroke-width="2" stroke-dasharray="6 6" opacity="0.55">
+    <animate attributeName="stroke-dashoffset" from="24" to="0" dur="1.4s" repeatCount="indefinite" />
+  </line>
+
+  <!-- Animated Data Packet Orbs -->
+  <circle r="4.5" fill="#00D4FF" filter="url(#glow)">
+    <animateMotion dur="4s" repeatCount="indefinite" path="M168,92 L792,92" />
+    <animate attributeName="opacity" values="0;1;1;1;0" keyTimes="0;0.08;0.5;0.92;1" dur="4s" repeatCount="indefinite" />
+  </circle>
+  <circle r="4" fill="#8B5CF6" filter="url(#glow)">
+    <animateMotion dur="4s" begin="2s" repeatCount="indefinite" path="M168,92 L792,92" />
+    <animate attributeName="opacity" values="0;1;1;1;0" keyTimes="0;0.08;0.5;0.92;1" dur="4s" begin="2s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Node 1: Data -->
+  <g>
+    <rect class="node p1" x="26" y="54" width="148" height="76" rx="10" stroke="#00D4FF" />
+    <text class="num" x="100" y="75" text-anchor="middle" fill="#00D4FF">01 · DATA</text>
+    <text class="title" x="100" y="97" text-anchor="middle">Ingestion</text>
+    <text class="sub" x="100" y="115" text-anchor="middle">Pandas · Validation</text>
+  </g>
+
+  <!-- Node 2: Features -->
+  <g>
+    <rect class="node p2" x="216" y="54" width="148" height="76" rx="10" stroke="#0EA5E9" />
+    <text class="num" x="290" y="75" text-anchor="middle" fill="#38BDF8">02 · FEATURES</text>
+    <text class="title" x="290" y="97" text-anchor="middle">Engineering</text>
+    <text class="sub" x="290" y="115" text-anchor="middle">TF-IDF · SMOTE</text>
+  </g>
+
+  <!-- Node 3: Modeling -->
+  <g>
+    <rect class="node p3" x="406" y="54" width="148" height="76" rx="10" stroke="#3B82F6" />
+    <text class="num" x="480" y="75" text-anchor="middle" fill="#60A5FA">03 · MODELING</text>
+    <text class="title" x="480" y="97" text-anchor="middle">ML &amp; Ranking</text>
+    <text class="sub" x="480" y="115" text-anchor="middle">XGBoost · Sklearn</text>
+  </g>
+
+  <!-- Node 4: Serving -->
+  <g>
+    <rect class="node p4" x="596" y="54" width="148" height="76" rx="10" stroke="#6366F1" />
+    <text class="num" x="670" y="75" text-anchor="middle" fill="#818CF8">04 · SERVING</text>
+    <text class="title" x="670" y="97" text-anchor="middle">APIs &amp; Tools</text>
+    <text class="sub" x="670" y="115" text-anchor="middle">FastAPI · MCP · SQL</text>
+  </g>
+
+  <!-- Node 5: Product -->
+  <g>
+    <rect class="node p5" x="786" y="54" width="148" height="76" rx="10" stroke="#8B5CF6" />
+    <text class="num" x="860" y="75" text-anchor="middle" fill="#A855F7">05 · PRODUCT</text>
+    <text class="title" x="860" y="97" text-anchor="middle">AI Solutions</text>
+    <text class="sub" x="860" y="115" text-anchor="middle">LLMs · Streamlit</text>
+  </g>
+
+  <!-- Footer accent bar -->
+  <rect x="26" y="146" width="908" height="2" rx="1" fill="url(#pipeGrad)" opacity="0.45" />
+</svg>

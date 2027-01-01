@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="142" viewBox="0 0 960 142" fill="none">
+  <style>
+    .frame { fill: #0D1117; stroke: #1E293B; stroke-width: 1.2; }
+    .topbar { fill: #111827; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; font-size: 12px; }
+    .label { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; font-size: 11px; font-weight: 700; fill: #00D4FF; letter-spacing: 0.8px; }
+    .value { font-family: 'Segoe UI', -apple-system, Roboto, sans-serif; font-size: 12.5px; fill: #E2E8F0; }
+    .live { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; font-size: 10.5px; font-weight: 700; fill: #10B981; letter-spacing: 1.2px; }
+    .bar { transform-box: fill-box; transform-origin: bottom; }
+  </style>
+  <defs>
+    <linearGradient id="waveGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#00D4FF" />
+      <stop offset="60%" stop-color="#3B82F6" />
+      <stop offset="100%" stop-color="#8B5CF6" />
+    </linearGradient>
+    <clipPath id="topClip">
+      <rect x="2" y="2" width="956" height="30" rx="12" />
+    </clipPath>
+  </defs>
+
+  <!-- Outer Card -->
+  <rect class="frame" x="2" y="2" width="956" height="138" rx="12" />
+  <path class="topbar" d="M2 14 C2 7.4 7.4 2 14 2 H946 C952.6 2 958 7.4 958 14 V32 H2 Z" />
+  <line x1="2" y1="32" x2="958" y2="32" stroke="#1E293B" stroke-width="1" />
+
+  <!-- Window Dots -->
+  <circle cx="22" cy="17" r="4.5" fill="#EF4444" opacity="0.85" />
+  <circle cx="38" cy="17" r="4.5" fill="#F59E0B" opacity="0.85" />
+  <circle cx="54" cy="17" r="4.5" fill="#10B981" opacity="0.85" />
+  <text class="mono" x="72" y="21" fill="#64748B">bhavyasri@ai-lab ~ status --live</text>
+
+  <!-- Live Pulsing Indicator -->
+  <circle cx="888" cy="17" r="4" fill="#10B981">
+    <animate attributeName="r" values="3.5;5;3.5" dur="1.6s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0.6;1;0.6" dur="1.6s" repeatCount="indefinite" />
+  </circle>
+  <text class="live" x="899" y="21">LIVE</text>
+
+  <!-- Telemetry Rows -->
+  <text class="label" x="26" y="56">FOCUS</text>
+  <text class="value" x="128" y="56">Generative AI, Large Language Models (LLMs) &amp; Applied ML</text>
+
+  <text class="label" x="26" y="79">BUILDING</text>
+  <text class="value" x="128" y="79">Intelligent Backend-Powered AI Applications &amp; Ranking Systems</text>
+
+  <text class="label" x="26" y="102">CORE STACK</text>
+  <text class="value" x="128" y="102">Python · Java · FastAPI · MCP · XGBoost · Scikit-learn · PostgreSQL</text>
+
+  <text class="label" x="26" y="125">EDUCATION</text>
+  <text class="value" x="128" y="125">B.Tech CSE (AI &amp; ML) · CMRIT Hyderabad · 2024–2028 · CGPA 9.39/10</text>
+
+  <!-- Subtle Divider Before Waveform -->
+  <line x1="762" y1="44" x2="762" y2="128" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 3" />
+
+  <!-- Animated Neural Activity Waveform -->
+  <text class="mono" x="860" y="56" text-anchor="middle" fill="#64748B" font-size="9.5" letter-spacing="1.2">SIGNAL</text>
+  <g fill="url(#waveGrad)" opacity="0.9">
+    <rect x="786" y="68" width="7" height="44" rx="3.5"><animate attributeName="height" values="18;44;24;38;18" dur="1.9s" repeatCount="indefinite" /><animate attributeName="y" values="94;68;88;74;94" dur="1.9s" repeatCount="indefinite" /></rect>
+    <rect x="802" y="68" width="7" height="44" rx="3.5"><animate attributeName="height" values="36;16;42;20;36" dur="1.7s" repeatCount="indefinite" /><animate attributeName="y" values="76;96;70;92;76" dur="1.7s" repeatCount="indefinite" /></rect>
+    <rect x="818" y="68" width="7" height="44" rx="3.5"><animate attributeName="height" values="26;46;18;40;26" dur="2.1s" repeatCount="indefinite" /><animate attributeName="y" values="86;66;94;72;86" dur="2.1s" repeatCount="indefinite" /></rect>
+    <rect x="834" y="68" width="7" height="44" rx="3.5"><animate attributeName="height" values="42;22;34;48;42" dur="1.6s" repeatCount="indefinite" /><animate attributeName="y" values="70;90;78;64;70" dur="1.6s" repeatCount="indefinite" /></rect>
+    <rect x="850" y="68" width="7" height="44" rx="3.5"><animate attributeName="height" values="20;38;48;16;20" dur="2.0s" repeatCount="indefinite" /><animate attributeName="y" values="92;74;64;96;92" dur="2.0s" repeatCount="indefinite" /></rect>
+    <rect x="866" y="68" width="7" height="44" rx="3.5"><animate attributeName="height" values="44;26;18;42;44" dur="1.8s" repeatCount="indefinite" /><animate attributeName="y" values="68;86;94;70;68" dur="1.8s" repeatCount="indefinite" /></rect>
+    <rect x="882" y="68" width="7" height="44" rx="3.5"><animate attributeName="height" values="28;42;24;34;28" dur="2.2s" repeatCount="indefinite" /><animate attributeName="y" values="84;70;88;78;84" dur="2.2s" repeatCount="indefinite" /></rect>
+    <rect x="898" y="68" width="7" height="44" rx="3.5"><animate attributeName="height" values="16;34;44;22;16" dur="1.5s" repeatCount="indefinite" /><animate attributeName="y" values="96;78;68;90;96" dur="1.5s" repeatCount="indefinite" /></rect>
+    <rect x="914" y="68" width="7" height="44" rx="3.5"><animate attributeName="height" values="38;20;36;44;38" dur="1.9s" repeatCount="indefinite" /><animate attributeName="y" values="74;92;76;68;74" dur="1.9s" repeatCount="indefinite" /></rect>
+  </g>
+  <text class="mono" x="860" y="126" text-anchor="middle" fill="#00D4FF" font-size="9.5" letter-spacing="0.8">LEARNING · SHIPPING</text>
+</svg>
