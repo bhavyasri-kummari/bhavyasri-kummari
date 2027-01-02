@@ -269,7 +269,7 @@ improving problem-solving skills.
 </p>
 
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Daily rotating developer quote" />
+  <a href="https://www.linkedin.com/in/bhavyasri091/"><img src="./assets/footer-cta.svg" alt="Open to Collaboration — Let's Build Something Intelligent Together: AI/ML Projects, GenAI & MCP Systems, Problem Solving" width="100%" /></a>
 </p>
 
 <!-- 11. PROFESSIONAL FOOTER -->

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="128" viewBox="0 0 960 128" fill="none">
+  <style>
+    .title { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-size: 20px; font-weight: 700; fill: #F8FAFC; letter-spacing: 0.3px; }
+    .eyebrow { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; font-size: 10.5px; font-weight: 700; fill: #00D4FF; letter-spacing: 2px; }
+    .chip-text { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; font-size: 11px; font-weight: 600; fill: #CBD5E1; }
+    .sub { font-family: 'Segoe UI', -apple-system, Roboto, sans-serif; font-size: 12px; fill: #94A3B8; }
+  </style>
+  <defs>
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="960" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00D4FF" stop-opacity="0.7" />
+      <stop offset="50%" stop-color="#3B82F6" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.7" />
+    </linearGradient>
+    <linearGradient id="glowLeft" x1="0" y1="0" x2="360" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00D4FF" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="glowRight" x1="960" y1="0" x2="600" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="sweep" x1="0" y1="0" x2="260" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00D4FF" stop-opacity="0" />
+      <stop offset="50%" stop-color="#00D4FF" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0" />
+      <animateTransform attributeName="gradientTransform" type="translate" from="-260 0" to="1220 0" dur="4.5s" repeatCount="indefinite" />
+    </linearGradient>
+  </defs>
+
+  <!-- Card Container -->
+  <rect x="2" y="2" width="956" height="124" rx="14" fill="#0D1117" stroke="url(#borderGrad)" stroke-width="1.2" />
+  <rect x="2" y="2" width="956" height="124" rx="14" fill="url(#glowLeft)" />
+  <rect x="2" y="2" width="956" height="124" rx="14" fill="url(#glowRight)" />
+
+  <!-- Subtle pulsing status dot + eyebrow -->
+  <circle cx="386" cy="28" r="3.5" fill="#10B981">
+    <animate attributeName="opacity" values="0.4;1;0.4" dur="2s" repeatCount="indefinite" />
+  </circle>
+  <text class="eyebrow" x="398" y="32">OPEN TO COLLABORATION</text>
+
+  <!-- Headline -->
+  <text class="title" x="480" y="61" text-anchor="middle">Let&#39;s Build Something Intelligent Together</text>
+
+  <!-- 3 Focus Chips -->
+  <g transform="translate(200, 78)">
+    <rect x="0" y="0" width="166" height="26" rx="13" fill="#111827" stroke="#1E293B" stroke-width="1" />
+    <circle cx="16" cy="13" r="3" fill="#00D4FF" />
+    <text class="chip-text" x="27" y="17">AI / ML Projects</text>
+  </g>
+  <g transform="translate(384, 78)">
+    <rect x="0" y="0" width="184" height="26" rx="13" fill="#111827" stroke="#1E293B" stroke-width="1" />
+    <circle cx="16" cy="13" r="3" fill="#3B82F6" />
+    <text class="chip-text" x="27" y="17">GenAI &amp; MCP Systems</text>
+  </g>
+  <g transform="translate(586, 78)">
+    <rect x="0" y="0" width="174" height="26" rx="13" fill="#111827" stroke="#1E293B" stroke-width="1" />
+    <circle cx="16" cy="13" r="3" fill="#8B5CF6" />
+    <text class="chip-text" x="27" y="17">Problem Solving</text>
+  </g>
+
+  <!-- Bottom animated beam -->
+  <rect x="24" y="122" width="912" height="2" rx="1" fill="#1E293B" />
+  <rect x="24" y="122" width="912" height="2" rx="1" fill="url(#sweep)" />
+</svg>
